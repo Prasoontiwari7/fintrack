@@ -138,15 +138,16 @@ export const getSummary = async (req, res, next) => {
 
     // Format metrics matching frontend array format
     const metrics = [
+
       {
-        label: 'Total Balance',
-        value: totalBalance,
+        label: "This Month's Spending",
+        value: monthlySpendingVal,
         change: '',
         up: true,
       },
       {
-        label: "This Month's Spending",
-        value: monthlySpendingVal,
+        label: 'Total Balance',
+        value: totalBalance,
         change: '',
         up: true,
       },
