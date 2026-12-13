@@ -9,6 +9,15 @@
 </p>
 
 <p align="center">
+  <a href="https://minor1-pearl.vercel.app">
+    <img src="https://img.shields.io/badge/Live%20Demo-minor1--pearl.vercel.app-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="FinTrack Live Demo" />
+  </a>
+  <a href="https://github.com/Prasoontiwari7/fintrack">
+    <img src="https://img.shields.io/badge/GitHub-Prasoontiwari7%2Ffintrack-181717?style=for-the-badge&logo=github&logoColor=white" alt="FinTrack Repo" />
+  </a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/MuRIL%20Transformer-6366F1?style=flat-square" />
