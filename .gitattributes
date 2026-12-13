@@ -1,1 +1,2 @@
-*.ipynb linguist-detectable=false
+*.ipynb linguist-vendored
+backend/chatbot/FinTrack_AI_Chatbot_Master_Presentation.html linguist-documentation
